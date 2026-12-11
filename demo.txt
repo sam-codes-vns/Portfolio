@@ -1,1 +1,2 @@
-Learning Github Api GET, PUT, POST, PATCH
+ This is the updated version of the file content
+                    Learning GitHub api
